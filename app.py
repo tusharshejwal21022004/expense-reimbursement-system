@@ -1,6 +1,7 @@
 from services.auth_service import login
 from services.expense_service import submit_expense
 from services.manager_service import approve_expense
+from services.finance_service import process_payment
 
 login_result = login("employee1", "emp123")
 print(login_result)
@@ -10,3 +11,6 @@ print(expense_result)
 
 approval_result = approve_expense(1)
 print(approval_result)
+
+payment_result = process_payment(1)
+print(payment_result)
